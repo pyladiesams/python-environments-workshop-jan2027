@@ -4,7 +4,7 @@
 
 A 90-minute online workshop by Maria Kalimeri for **PyLadies Amsterdam**, scheduled for **26 January 2027**.
 
-_TODO (before publication) Workshop materials — draft for organizer review, December 2026._
+_TBA: Slidedeck_
 
 ## About the workshop
 
@@ -71,7 +71,7 @@ Each part contains step-by-step instructions and a **STOP HERE** checkpoint. Dur
 
 ### Presentation and solutions
 
-_TODO (before publication) temporary, replace this with presentation without notes_
+_TBA: Slidedeck_
 
 - [Workshop presentation](workshop/PyLadies_Give_Your_Python_Project_Some_Space.pptx)
 - [Exercise solutions](solutions/solutions.md)
